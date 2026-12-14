@@ -35,6 +35,6 @@ jobs:
           RENOVATE_INHERIT_CONFIG_REPO_NAME: 'garuda-tunnel/.github'
           RENOVATE_INHERIT_CONFIG_FILE_NAME: 'renovate.json'
           RENOVATE_AUTODISCOVER: 'true'
-          RENOVATE_AUTODISCOVER_FILTER: 'garuda-tunnel/*-internal'
+          RENOVATE_AUTODISCOVER_FILTER: 'garuda-tunnel/remnawave-internal'
           RENOVATE_ONBOARDING: 'false'
           RENOVATE_REQUIRE_CONFIG: 'optional'
